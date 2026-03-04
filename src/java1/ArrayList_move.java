@@ -1,7 +1,7 @@
 package java1;
 
-import com.sun.javaws.IconUtil;
-import org.omg.CORBA.Object;
+//import com.sun.javaws.IconUtil;
+//import org.omg.CORBA.Object;
 
 public  class ArrayList_move<E> implements list2<E> {
     private int size;
