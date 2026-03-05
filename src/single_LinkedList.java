@@ -1,6 +1,6 @@
 import java1.list2;
 
-public abstract class LinkedList<E> implements list2<E> {
+public abstract class LinkedList_java<E> implements list2<E> {
     private int size;
     private Node<E> first;
     private static class Node<E>{//内部类

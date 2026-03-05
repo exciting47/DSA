@@ -11,6 +11,7 @@ public class 数据结构 {
        for example:
        数组（顺序储存，容量确定）、动态数组
        链表（链式存储的线性表，所有元素的内存地址不一定连续）头节点，尾节点。包括size,first指向第一个节点（element，next ）
+       单向链表以及    双向链表（element,prev,next),链表含有size,first,last
 
 
     */

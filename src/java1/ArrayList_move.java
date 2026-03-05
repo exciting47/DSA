@@ -111,8 +111,19 @@ public  class ArrayList_move<E> implements list2<E> {
         elements[--size]=null;
         return old;
     }
+//缩容一半
+private void trim(){
+        int capacity=elements.length;
+        if(size>=(capacity>>1) ) return;
 
+        int newCapacity= capacity>>1;
+        E[] newElements=(E[])new Object[newCapacity];
+        for(int i =0;i<size;i++){
+            newElements[i]=elements[i];
+        }
+        elements=newElements;
 
+}
 
 
 

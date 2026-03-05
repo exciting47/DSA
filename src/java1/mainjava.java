@@ -5,6 +5,7 @@ package java1;
 正确性，可读性，健壮性（不合理输入的处理能力
 时间复杂度time complexity
 空间复杂度space complexity
+连续多次复杂度比较低，又会有复杂度较高的时候，使用均摊复杂度
 Big O法：忽略常数->O(1)，系数，低阶；对数省略底数为log ; n*log n +log n为n*log n)
 O(1)<O(logn)<O(n)<O(nlogn)<O(n^2)<O(n^3)<O(2^n)<O(n!)<O(n^n)
 
