@@ -1,5 +1,6 @@
 import java1.list2;
-
+//单向循环链表
+//单向链表
 public abstract class LinkedList_java<E> implements list2<E> {
     private int size;
     private Node<E> first;
@@ -74,4 +75,5 @@ public abstract class LinkedList_java<E> implements list2<E> {
             node=node.next;
         }
     }
+
 }
